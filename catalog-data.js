@@ -1,4 +1,3 @@
-// 현대해상 Hi2607 공식 약관 기반 요약. verified: false는 개별 원문 미대조.
 window.COVERAGE_CATALOG = {
   "children": [
     {
@@ -26,13 +25,16 @@ window.COVERAGE_CATALOG = {
       "term": "출생일부터 1년 보장 · 태아납 또는 전기납 12회차 (공개 설계 안내, 실제 설계서 확인)",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=435",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "exampleAmount": "일 3만원",
       "maxNote": "30세 만기 가입제안서의 저체중아입원일당 예시. 100세 예시에는 1만원인 설계도 있음. 최대 가입 가능액 미확인.",
       "maxSourceUrl": "https://ilabs.im/guide/sources/hd-2607-30",
       "enrollment": "출생 전 태아전용 특약. 임신 22주 이내 우선 검토(공개 설계 안내 기준 22주 6일); 정확한 담보별 마감·고지·인수조건은 GA 기준 확인.",
-      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd"
+      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "출생 체중 2.2kg, 인큐베이터 7일 사용이라면 다른 지급 요건 충족 시 3~7일째의 5일분을 검토합니다."
     },
     {
       "id": 2,
@@ -41,7 +43,7 @@ window.COVERAGE_CATALOG = {
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "선천성,다발성,기형,구순구개열,심장,수술비",
-      "summary": "약관상 특정선천이상Ⅱ 또는 다발성선천이상Ⅱ로 확진 후 치료 목적 수술을 받으면 수술 1회마다 해당 보장의 가입금액을 지급합니다.",
+      "summary": "약관상 특정선천이상Ⅱ 또는 다발성선천이상Ⅱ로 확진 후 치료 목적 수술을 받으면 수술 1회마다 해당 보장의 가입금액을 지급합니다. (대표 대상·상황: 혀유착증(Q38.1), 부이개(Q17.0))",
       "checks": [
         "특정선천이상Ⅱ와 다발성선천이상Ⅱ, 각각 수술 1회당 가입금액 지급.",
         "다발성 7개 분류: 혀유착증(Q38.1), 대설증(Q38.2), 기타 혀기형(Q38.3), 선천성 비신생물성 모반(Q82.5), 부이개(Q17.0), 선천성 음낭수종(P83.5), 피부의 기타 선천기형(Q82.8).",
@@ -59,13 +61,16 @@ window.COVERAGE_CATALOG = {
       "term": "공시 최대 확인 조건: 10년납 20세만기 (다른 조건은 설계서 확인)",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=647",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "특정 500만원 · 다발성 10만원",
       "maxNote": "특정/다발성 선천이상Ⅱ수술, 10년납 20세만기. 다발성은 10만원 고정. 연간 1회형은 별도.",
       "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
       "enrollment": "태아 가입 설계에서 함께 검토 가능. 일부 담보는 임신 22주 이내만 가입 가능하며 이 담보의 정확한 마감 및 출생 후 가입 가능 여부는 해당 상품의 인수기준을 확인합니다.",
-      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd"
+      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "Q38.1 · Q17.0",
+      "claimLine": "선천성 질환 진단 후 교정 수술을 받았다면 진단코드와 수술기록으로 어떤 분류에 해당하는지 확인합니다."
     },
     {
       "id": 3,
@@ -91,13 +96,16 @@ window.COVERAGE_CATALOG = {
       "term": "출생일부터 1년 보장 · 태아납 또는 전기납 12회차 (공개 설계 안내, 실제 설계서 확인)",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=435",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "exampleAmount": "일 1만원",
       "maxNote": "동일 상품의 2026년 9월 7일자 공개 가입제안서에 기재된 예시 금액. 최대 미확인.",
       "maxSourceUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=12",
       "enrollment": "출생 전 태아전용 특약. 임신 22주 이내 우선 검토(공개 설계 안내 기준 22주 6일); 정확한 담보별 마감·고지·인수조건은 GA 기준 확인.",
-      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd"
+      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "출생 직후 호흡곤란으로 입원한 경우 진단코드가 별표38에 해당하는지와 입원 기간을 확인합니다."
     },
     {
       "id": 4,
@@ -124,7 +132,7 @@ window.COVERAGE_CATALOG = {
       "term": "출생일부터 1년 보장 · 태아납 또는 전기납 12회차 (공개 설계 안내, 실제 설계서 확인)",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=379",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "exampleAmount": "1종 30만원 · 2종 100만원 · 3종 1천만원",
       "maxNote": "30세 만기 공개 가입제안서의 종별 예시 가입금액. 종별 실제 최대 미확인.",
@@ -160,7 +168,10 @@ window.COVERAGE_CATALOG = {
           "sourceLabel": "별표26 원문 (894~895쪽)",
           "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=894"
         }
-      ]
+      ],
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "선천장해가 확인되면 단순 진단명 대신 별표26에서 해당 종을 확인합니다."
     },
     {
       "id": 5,
@@ -169,7 +180,7 @@ window.COVERAGE_CATALOG = {
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "어린이,심장,선천이상,수술비,시술",
-      "summary": "가슴을 열어 심장을 수술하는 담보와 카테터 등으로 치료하는 심장시술 담보는 다릅니다.",
+      "summary": "가슴을 열어 심장을 수술하는 담보와 카테터 등으로 치료하는 심장시술 담보는 다릅니다. (대표 대상·상황: 동맥관·심방중격결손 폐쇄술, 풍선판막성형술)",
       "checks": [
         "개흉심장수술: 약관상 개흉술을 동반한 치료 수술, 최초 1회",
         "심장시술: 동맥관·심방중격결손 폐쇄술, 풍선판막성형술 등 약관에 열거된 시술, 최초 1회",
@@ -186,13 +197,16 @@ window.COVERAGE_CATALOG = {
       "term": "공개 가입 예시: 20년납 30세만기 (개흉 300만원·시술 200만원)",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=645",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "개흉 300만원 · 시술 200만원",
       "maxNote": "어린이개흉심장수술 및 어린이심장시술 각각.",
       "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
       "enrollment": "태아 가입 설계에서 함께 검토 가능. 일부 담보는 임신 22주 이내만 가입 가능하며 이 담보의 정확한 마감 및 출생 후 가입 가능 여부는 해당 상품의 인수기준을 확인합니다.",
-      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd"
+      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "심방중격결손을 카테터로 폐쇄했다면 개흉수술이 아닌 심장시술 담보를 검토합니다."
     },
     {
       "id": 6,
@@ -201,7 +215,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "지급 조건",
       "keywords": "악성신생물,암,일반암,소아암,백혈병,진단금",
-      "summary": "약관의 악성신생물 분류표에 해당하는 암으로 진단확정되면 최초 1회 가입금액을 지급합니다.",
+      "summary": "약관의 악성신생물 분류표에 해당하는 암으로 진단확정되면 최초 1회 가입금액을 지급합니다. (대표 대상·상황: 백혈병)",
       "checks": [
         "별표10 악성신생물 분류표 기준",
         "갑상선암·기타피부암·제자리암·경계성종양은 유사암으로 분리",
@@ -218,11 +232,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=235",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "1억원",
       "maxNote": "암진단Ⅱ(유사암 제외).",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "백혈병 등 악성신생물 확진 시 일반암 진단금 해당 여부를 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 7,
@@ -231,7 +249,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "지급 조건",
       "keywords": "갑상선암,기타피부암,제자리암,경계성종양,소액암",
-      "summary": "기타피부암·갑상선암·제자리암·경계성종양의 진단금을 일반암과 별도로 보장합니다.",
+      "summary": "기타피부암·갑상선암·제자리암·경계성종양의 진단금을 일반암과 별도로 보장합니다. (대표 대상·상황: 갑상선암(C73), 기타피부암(C44))",
       "checks": [
         "4종 각각 최초 1회 지급",
         "기타피부암 C44, 갑상선암 C73 등 약관 분류표 확인",
@@ -248,24 +266,29 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=238",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "2천만원",
       "maxNote": "유사암진단Ⅱ.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "C73 · C44",
+      "claimLine": "갑상선암 진단 시 일반암이 아니라 유사암 가입금액과 지급 사유를 검토합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 8,
-      "name": "항암방사선치료Ⅱ · 항암약물치료Ⅱ",
+      "name": "항암방사선치료Ⅱ (약물치료 별도 검토)",
       "category": "암 진단·치료",
       "type": "어린이 일반",
       "topic": "중복 보장",
-      "keywords": "항암,약물,방사선,표적항암,암치료,수술비",
-      "summary": "암을 직접 치료하기 위해 방사선치료 또는 항암약물치료를 실제 받은 경우 지급하는 별도 담보입니다.",
+      "keywords": "항암,약물,방사선,표적항암,암치료,수술비 항암방사선치료",
+      "summary": "암을 직접 치료하기 위해 방사선치료 또는 항암약물치료를 실제 받은 경우 지급하는 별도 담보입니다. 방사선치료 사례를 별도로 검토합니다.",
       "checks": [
         "암 진단만으로 지급되지 않고 실제 해당 치료가 필요",
         "각 담보 약관상 최초 1회 및 암·유사암별 지급률 확인",
-        "일반암으로 해당 항암치료 보험금을 받은 뒤 진단된 유사암 치료에는 같은 담보에서 지급하지 않는 제한 있음"
+        "일반암으로 해당 항암치료 보험금을 받은 뒤 진단된 유사암 치료에는 같은 담보에서 지급하지 않는 제한 있음",
+        "치료 목적, 방사선 정의, 최초·반복 지급 및 유사암 조건"
       ],
       "catalog": "children",
       "priority": null,
@@ -278,11 +301,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=363",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "방사선 3천만원 · 약물 3천만원",
       "maxNote": "항암방사선치료Ⅱ 및 항암약물치료Ⅱ 각각.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "뇌종양 또는 유방암에 방사선치료를 시행한 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 9,
@@ -290,12 +317,13 @@ window.COVERAGE_CATALOG = {
       "category": "뇌·심장",
       "type": "어린이 일반",
       "topic": "지급 조건",
-      "keywords": "뇌졸중,뇌출혈,뇌경색,뇌혈관,진단금",
-      "summary": "약관상 뇌혈관질환 또는 신생아뇌출혈로 확진되면 진단금을 지급합니다.",
+      "keywords": "뇌졸중,뇌출혈,뇌경색,뇌혈관,진단금 뇌혈관질환진단비",
+      "summary": "약관상 뇌혈관질환 또는 신생아뇌출혈로 확진되면 진단금을 지급합니다. 대표 검토 대상: 뇌혈관질환(뇌출혈, 뇌경색 등)의 진단을 대상으로 하는 보장 유형입니다.",
       "checks": [
         "뇌혈관질환 가입금액 100%, 신생아뇌출혈 20%",
         "각각 최초 1회; 뇌혈관질환 보험금 수령 이후 진단된 신생아뇌출혈은 제외",
-        "별표17과 전문의의 영상검사 등 진단 근거 확인"
+        "별표17과 전문의의 영상검사 등 진단 근거 확인",
+        "질병분류표, 진단 기준 및 신생아 별도 조건"
       ],
       "catalog": "children",
       "priority": null,
@@ -308,11 +336,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=349",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "3천만원",
       "maxNote": "뇌혈관질환진단.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "I60–I69 (일반 분류 참고, 약관 범위 미확정)",
+      "claimLine": "MRI 등 검사로 뇌경색이 확정 진단된 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 10,
@@ -338,11 +370,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=348",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "5천만원",
       "maxNote": "뇌졸중진단. 뇌출혈진단 단독 담보와 다름.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "뇌출혈 진단명만으로 담보를 단정하지 말고 코드, 신생아 여부, 가입한 뇌혈관 담보를 비교합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 11,
@@ -350,12 +386,13 @@ window.COVERAGE_CATALOG = {
       "category": "뇌·심장",
       "type": "어린이 일반",
       "topic": "지급 조건",
-      "keywords": "심근경색,협심증,심장,허혈,진단금",
-      "summary": "특정Ⅱ 분류표에 해당하는 심혈관질환이 확진되면 최초 1회 진단금을 지급합니다.",
+      "keywords": "심근경색,협심증,심장,허혈,진단금 심혈관질환진단비",
+      "summary": "특정Ⅱ 분류표에 해당하는 심혈관질환이 확진되면 최초 1회 진단금을 지급합니다. 대표 검토 대상: 상품별 특정 심혈관질환 분류에 해당하는 진단을 대상으로 하는 보장 유형입니다.",
       "checks": [
         "별표92 해당 질병 확인",
         "심전도, 심장초음파, 관상동맥촬영, 심장효소검사 등 객관적 이상소견으로 진단",
-        "특정Ⅰ·I49·특정Ⅱ 등 실제 가입 담보를 구별"
+        "특정Ⅰ·I49·특정Ⅱ 등 실제 가입 담보를 구별",
+        "특정Ⅰ·Ⅱ, 부정맥 등 세부 분류 및 중복 지급"
       ],
       "catalog": "children",
       "priority": null,
@@ -368,11 +405,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=359",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "3천만원",
       "maxNote": "심혈관질환(특정Ⅱ)진단. 기타 심혈관 담보와 다름.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "상품별 분류표 확인 필요",
+      "claimLine": "심장질환 확진 후 해당 특정 분류표를 대조하는 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 12,
@@ -381,7 +422,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "지급 조건",
       "keywords": "골절,부러짐,치아파절,뼈,깁스",
-      "summary": "사고로 뼈가 부러져 약관상 골절로 확진되면 사고 1건당 가입금액을 지급합니다.",
+      "summary": "사고로 뼈가 부러져 약관상 골절로 확진되면 사고 1건당 가입금액을 지급합니다. (대표 대상·상황: 팔 골절)",
       "checks": [
         "별표2 골절 분류표 적용",
         "골절 진단 담보와 치아파절 제외 담보를 구분",
@@ -398,11 +439,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=122",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "50만원",
       "maxNote": "골절진단(치아파절 제외형과 별도).",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "놀이터에서 넘어져 팔 골절로 진단받았다면 수술하지 않았더라도 진단금 지급 사유를 검토할 수 있습니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 13,
@@ -411,7 +456,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "지급 조건",
       "keywords": "화상,열상,중증화상,부식",
-      "summary": "사고로 심재성 2도 이상의 화상에 해당하면 사고 1건당 가입금액을 지급합니다.",
+      "summary": "사고로 심재성 2도 이상의 화상에 해당하면 사고 1건당 가입금액을 지급합니다. (대표 대상·상황: 심재성 2도 이상 화상)",
       "checks": [
         "심재성 2도 이상; 화상 분류표 별표4",
         "표재성 2도는 이 담보의 지급 대상이 아님",
@@ -428,11 +473,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=126",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "100만원",
       "maxNote": "화상진단. 화상통합보장과 별도.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "뜨거운 물에 데었어도 화상의 깊이와 진단기록을 확인해야 합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 14,
@@ -458,11 +507,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=88",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "5억원",
       "maxNote": "기본계약, 20년납 100세만기 조건으로 확인.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "가입금액 1억원에 약관상 장해지급률 10%로 확정될 경우 계산상 1천만원입니다(다른 제한 없을 때).",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 15,
@@ -471,7 +524,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "중복 보장",
       "keywords": "상해,교통사고,수술,골절수술,화상수술,수술비",
-      "summary": "사고 치료를 위해 약관에서 정한 수술을 받으면 사고 1건당 가입금액을 지급합니다.",
+      "summary": "사고 치료를 위해 약관에서 정한 수술을 받으면 사고 1건당 가입금액을 지급합니다. (대표 대상·상황: 골절 치료 수술)",
       "checks": [
         "상해의 직접 결과 및 치료 목적 수술",
         "절단·절제 등 수술 정의 충족 필요; 흡인·천자 등 제외",
@@ -488,11 +541,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=153",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "50만원",
       "maxNote": "상해수술Ⅱ.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "골절로 수술을 받은 경우 상해수술Ⅱ 지급 기준과 사고당 조건을 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 16,
@@ -518,13 +575,16 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=464",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "10만원",
       "maxNote": "질병수술Ⅱ(선천포함) 고정 가입금액. 혀유착증 제외형 등은 별도.",
       "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
       "enrollment": "선천포함형은 태아 가입 단계에서 검토. 공개 Hi2607 설계안에 선천포함·혀유착증제외형 22주까지라는 설계사 안내가 있으나 GA의 실제 인수기준을 확인합니다.",
-      "enrollmentUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=8"
+      "enrollmentUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=8",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "선천이상 치료 수술이라도 가입한 질병수술Ⅱ 세부 유형에 따라 지급 여부가 달라집니다."
     },
     {
       "id": 17,
@@ -532,8 +592,8 @@ window.COVERAGE_CATALOG = {
       "category": "수술비",
       "type": "어린이 일반",
       "topic": "지급 조건",
-      "keywords": "종수술 종별수술 1종 2종 3종 4종 5종 1-5종 수술비 편도 아데노이드 탈장 충수염 맹장 백내장 갑상선 디스크 암 방사선 내시경",
-      "summary": "진단확정된 질병을 치료할 목적으로 별표116 수술분류표에 해당하는 수술을 받으면 해당 종의 가입금액을 지급합니다. 의료비 크기가 아니라 수술 방법·부위·약관 분류 및 면책 조건으로 결정합니다.",
+      "keywords": "종수술 종별수술 1종 2종 3종 4종 5종 1-5종 수술비 편도 아데노이드 탈장 충수염 맹장 백내장 갑상선 디스크 암 방사선 내시경 백내장수술, 편도절제술, 치핵수술, 손가락 건초염수술, 제왕절개, 비골수술 대장용종제거술, 충수절제술(맹장수술), 자궁근종절제술, 탈장수술 관혈적 디스크수술, 갑상선절제술, 일부 위절제술, 고관절수술, 유방절제술, 인공관절치환술, 복강경 담낭절제술 폐엽절제술, 신장절제술, 간절제술 개심술, 관상동맥우회술(CABG), 심장판막수술, 뇌종양제거술, 장기이식수술",
+      "summary": "진단확정된 질병을 치료할 목적으로 별표116 수술분류표에 해당하는 수술을 받으면 해당 종의 가입금액을 지급합니다. 의료비 크기가 아니라 수술 방법·부위·약관 분류 및 면책 조건으로 결정합니다. (대표 대상·상황: 편도·아데노이드 절제(1종), 충수절제술(2종)) 종별 대표 수술 사례는 아래 참고표를 확인하세요. 제공 이미지의 분류는 해당 상품의 보장 확정이 아닙니다.",
       "checks": [
         "별표116의 1~5종 수술Ⅳ 분류표 해당 여부 및 치료 목적을 확인합니다.",
         "같은 질병으로 동시에 여러 수술을 하면 원칙적으로 가장 높은 금액 한 종류만 지급합니다. 신체부위와 의학적 치료 목적이 다른 독립 수술은 각각 지급할 수 있습니다.",
@@ -546,50 +606,73 @@ window.COVERAGE_CATALOG = {
       "opinion": "",
       "source": "현대해상 굿앤굿어린이종합보험Q(Hi2607) 1·3종, 특약 2-113·2-113-1 PDF 491–493쪽, 별표116 973–977쪽",
       "medical": "종수술은 수술 난이도나 병원비 기준이 아니라 분류표에 열거된 수술·방법에 따른 보장입니다. 같은 질병이라도 개복·복강경·내시경·경피 등 실제 수술 방법이나 암 종류에 따라 종수가 달라질 수 있습니다.",
-      "example": "편도·아데노이드 절제는 1종, 충수절제술은 2종으로 분류표에 기재되어 있습니다. 가입금액이 1종 20만원, 2종 50만원이라면 각각 지급조건 충족 시 해당 금액을 검토합니다. 단, 동일 질병 동시 수술은 별도 규정이 적용됩니다.",
+      "example": "편도·아데노이드 절제 또는 충수절제술을 받은 경우 해당 종의 지급 조건을 확인합니다.",
       "condition": "질병의 직접적인 치료 목적과 별표116 수술분류표 충족, 제4조 면책 여부가 핵심입니다.",
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=491",
-      "verified": true,
-      "maxStatus": "verified-public",
-      "maxAmount": "1종 20만원 · 2종 50만원 · 3종 200만원 · 4종 1천만원 · 5종 1천만원",
-      "maxNote": "질병수술Ⅳ(1~5종)(수술회당지급), 종별 각각의 입력 상한. 합산 가입 또는 보험금 지급을 보장하지 않음.",
+      "verified": false,
+      "maxStatus": "unconfirmed",
+      "maxNote": "종별 가입금액은 실제 설계서 확인.",
       "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
       "detailSections": [
         {
-          "title": "1~5종 대표 수술 및 공시 입력 상한",
+          "title": "1~5종 대표 수술 사례 (제공 이미지 기준)",
           "headers": [
             "종류",
-            "대표 수술 (별표116)",
-            "공시 최대 입력액"
+            "대표 수술 예시"
           ],
           "table": [
             [
               "1종",
-              "편도·아데노이드 절제, 탈장 근본수술, 백내장 수정체 관혈수술",
-              "20만원"
+              "백내장수술, 편도절제술, 치핵수술, 손가락 건초염수술, 제왕절개, 비골수술"
             ],
             [
               "2종",
-              "충수절제술, 중이 관혈수술(튜브유치술 제외)",
-              "50만원"
+              "대장용종제거술, 충수절제술(맹장수술), 자궁근종절제술, 탈장수술"
             ],
             [
               "3종",
-              "갑상선·부갑상선 관혈수술, 심박조율기 매입술",
-              "200만원"
+              "관혈적 디스크수술, 갑상선절제술, 일부 위절제술, 고관절수술, 유방절제술, 인공관절치환술, 복강경 담낭절제술"
             ],
             [
               "4종",
-              "개복을 수반한 위 절제, 개복을 수반한 간·췌장 관혈수술",
-              "1천만원"
+              "폐엽절제술, 신장절제술, 간절제술"
             ],
             [
               "5종",
-              "심장 이식(수용자), 개두술을 수반한 두개내 관혈수술, 일부 관혈적 암 근치수술",
-              "1천만원"
+              "개심술, 관상동맥우회술(CABG), 심장판막수술, 뇌종양제거술, 장기이식수술"
+            ]
+          ],
+          "note": "사용자 제공 이미지의 상품 미상 예시이며 해당 상품 약관으로 확인되지 않았습니다. 현대해상 Hi2607 기존 요약에서는 탈장 근본수술이 1종으로 기재되는 등 차이가 있습니다. 실제 계약의 수술분류표와 수술 방법을 확인해야 합니다."
+        },
+        {
+          "title": "Hi2607 기존 약관 요약상 대표 수술",
+          "headers": [
+            "종류",
+            "대표 수술 (별표116)"
+          ],
+          "table": [
+            [
+              "1종",
+              "편도·아데노이드 절제, 탈장 근본수술, 백내장 수정체 관혈수술"
+            ],
+            [
+              "2종",
+              "충수절제술, 중이 관혈수술(튜브유치술 제외)"
+            ],
+            [
+              "3종",
+              "갑상선·부갑상선 관혈수술, 심박조율기 매입술"
+            ],
+            [
+              "4종",
+              "개복을 수반한 위 절제, 개복을 수반한 간·췌장 관혈수술"
+            ],
+            [
+              "5종",
+              "심장 이식(수용자), 개두술을 수반한 두개내 관혈수술, 일부 관혈적 암 근치수술"
             ]
           ],
           "note": "Hi2607의 표 및 공개 가격공시 기준. 모든 수술에 동일 종을 보장한다는 의미가 아니며, 실제 계약 가입금액·면책·분류표와 수술기록을 확인해야 합니다.",
@@ -630,7 +713,11 @@ window.COVERAGE_CATALOG = {
             }
           ]
         }
-      ]
+      ],
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "수술 후 수술기록지와 해당 계약의 수술분류표를 대조하여 종별 지급 여부를 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 18,
@@ -639,7 +726,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "중복 보장",
       "keywords": "맹장,충수염,충수,복통,수술비",
-      "summary": "충수염으로 확진되어 치료 목적의 수술을 받으면 최초 1회 가입금액을 지급합니다.",
+      "summary": "충수염으로 확진되어 치료 목적의 수술을 받으면 최초 1회 가입금액을 지급합니다. (대표 대상·상황: 충수절제술)",
       "checks": [
         "충수염 분류표 별표44",
         "진단뿐 아니라 약관상 수술 필요",
@@ -656,11 +743,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=511",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "30만원",
       "maxNote": "충수염수술.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "맹장염으로 충수를 절제했다면 충수염수술 담보를 검토합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 19,
@@ -669,7 +760,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "중복 보장",
       "keywords": "탈장,서혜부탈장,배꼽탈장,수술비,어린이",
-      "summary": "약관상 탈장으로 확진되고 치료를 위한 수술을 받으면 수술 1회당 가입금액을 지급합니다.",
+      "summary": "약관상 탈장으로 확진되고 치료를 위한 수술을 받으면 수술 1회당 가입금액을 지급합니다. (대표 대상·상황: 서혜부 탈장 교정술)",
       "checks": [
         "탈장 진단확정 및 치료 목적 수술",
         "탈장 분류표와 수술 정의 확인",
@@ -686,11 +777,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=640",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "30만원",
       "maxNote": "소아탈장수술.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "서혜부 탈장 교정술을 받은 경우 수술기록 및 진단명을 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 20,
@@ -699,7 +794,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "보험료 검토",
       "keywords": "수족구병,수족구,감염병,어린이",
-      "summary": "의사가 약관상 수족구병으로 확진하면 보험연도마다 1회 가입금액을 지급합니다.",
+      "summary": "의사가 약관상 수족구병으로 확진하면 보험연도마다 1회 가입금액을 지급합니다. (대표 대상·상황: 수족구병(B08.4))",
       "checks": [
         "질병코드 B08.4",
         "연간은 달력연도가 아닌 계약일 기준 1년",
@@ -716,11 +811,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=698",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "30만원",
       "maxNote": "수족구진단(연간 1회한), 10년납 20세만기.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "B08.4",
+      "claimLine": "어린이집에서 수족구에 걸린 뒤 같은 보험연도에 또 걸리면 두 번째 진단금은 지급 제한을 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 21,
@@ -746,11 +845,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=623",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "10만원",
       "maxNote": "10만원 고정. 중증아토피진단 담보 선가입 조건이 있음.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "습진이나 피부발진만으로는 확정할 수 없으며 의사가 확진한 질병명을 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 22,
@@ -776,20 +879,24 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=231",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "1억원",
       "maxNote": "질병후유장해.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "가입금액 3천만원, 장해지급률 10%라면 다른 제한 없을 때 계산상 300만원입니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 23,
       "name": "질병입원일당Ⅱ(1~180일)",
-      "category": "입원·통원",
+      "category": "입원일당",
       "type": "어린이 일반",
       "topic": "보험료 검토",
       "keywords": "입원일당,질병입원,병실,입원,요양",
-      "summary": "질병을 직접 치료하기 위해 입원하면 첫날부터 가입금액을 일당으로 지급합니다.",
+      "summary": "질병을 직접 치료하기 위해 입원하면 첫날부터 가입금액을 일당으로 지급합니다. (대표 대상·상황: 폐렴 치료 입원)",
       "checks": [
         "1회 입원당 180일 한도",
         "24시간 이내 입원·퇴원은 실제 입원실 체류 6시간 이상 기준",
@@ -806,20 +913,24 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=415",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "일 5만원",
       "maxNote": "질병입원일당Ⅱ(1~180일).",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "폐렴으로 5일 입원하면 가입금액 × 5일 지급 요건을 검토합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 24,
       "name": "상해입원일당(1~180일)",
-      "category": "입원·통원",
+      "category": "입원일당",
       "type": "어린이 일반",
       "topic": "보험료 검토",
       "keywords": "상해입원,교통사고,입원일당,입원",
-      "summary": "사고로 다쳐 치료 목적 입원 시 첫날부터 가입금액을 일당으로 지급합니다.",
+      "summary": "사고로 다쳐 치료 목적 입원 시 첫날부터 가입금액을 일당으로 지급합니다. (대표 대상·상황: 교통사고 치료 입원)",
       "checks": [
         "1회 입원당 180일 한도",
         "24시간 이내 입퇴원은 실제 입원실 6시간 이상 기준",
@@ -836,16 +947,20 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=133",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "일 5만원",
       "maxNote": "상해입원일당(1~180일).",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "교통사고 이후 4일 입원했다면 사고와 입원치료의 인과관계를 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 25,
       "name": "질병·상해 중환자실 입원일당",
-      "category": "입원·통원",
+      "category": "입원일당",
       "type": "어린이 일반",
       "topic": "중복 보장",
       "keywords": "1인실,중환자실,상급종합병원,종합병원,입원일당,NICU",
@@ -866,11 +981,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=136",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "질병 일 30만원 · 상해 일 30만원",
       "maxNote": "각 1~180일 중환자실 입원일당. 일반 입원일당의 한도와 별도.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "중환자실에 3일, 일반 병실에 5일 입원하면 중환자실 일당은 중환자실 기간을 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 26,
@@ -896,11 +1015,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=569",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "20만원",
       "maxNote": "응급실내원진료비Ⅱ(응급).",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "아이가 심한 증상으로 응급실을 찾았다면 방문했다는 사실만이 아니라 응급 기준 충족 여부가 중요합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 29,
@@ -926,11 +1049,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=596",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "대인 1억원 · 누수 1억원 · 누수외 1억원",
       "maxNote": "가족 누수포함형 갱신형, 전기납 3년만기. 대인 및 누수외 1억원 고정, 대물 누수는 1천만원·5천만원·1억원 중 선택. 손해사정 및 비례보상 기준 적용.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "아이가 타인의 물건을 실수로 파손했을 때 법률상 배상책임과 면책 여부를 검토합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 30,
@@ -939,7 +1066,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "지급 조건",
       "keywords": "납입면제,납입지원,보험료,암,장해",
-      "summary": "약관상 중대한 질병·장해 등에 해당하면 보험료 납입면제 규정이 적용될 수 있고, 별도의 납입면제대상 담보는 정해진 보험금을 지급합니다.",
+      "summary": "약관상 중대한 질병·장해 등에 해당하면 보험료 납입면제 규정이 적용될 수 있고, 별도의 납입면제대상 담보는 정해진 보험금을 지급합니다. (대표 대상·상황: 일반암, 장해지급률 50% 이상 등)",
       "checks": [
         "보통약관 제3조의2와 특약 3-5는 구별",
         "상해·질병 장해지급률 50% 이상, 일반암, 뇌혈관·특정 심혈관질환 등 약관상 열거 사유 확인",
@@ -956,11 +1083,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=89",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "100만원",
       "maxNote": "보험료납입면제대상담보 가입금액 최대 100만원, 전기납 20년만기. 보험료 납입면제 자체의 금액 상한이 아님.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "일반암으로 확정된 경우 치료비 담보 보험금과 향후 납입면제 대상 보험료를 각각 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 31,
@@ -989,7 +1120,7 @@ window.COVERAGE_CATALOG = {
       "term": "출생일부터 1년 보장 · 태아납 또는 전기납 12회차 (공개 설계 안내, 실제 설계서 확인)",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=437",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "exampleAmount": "30일형 일 3만원",
       "maxNote": "30일형 일 3만원은 2026년 9월 7일자 공개 가입제안서의 예시입니다. 10·30·60일형은 지급일수 한도의 구분이며, 30일형의 3만원도 최대 가입 가능액이 아닙니다. 각 형의 인수 한도 및 동시 가입 가능 여부는 별도 확인해야 합니다.",
@@ -1084,7 +1215,10 @@ window.COVERAGE_CATALOG = {
         }
       ],
       "enrollment": "출생 전 태아전용 특약. 임신 22주 이내 우선 검토(공개 설계 안내 기준 22주 6일); 정확한 담보별 마감·고지·인수조건은 GA 기준 확인.",
-      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd"
+      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "예: 출생 체중 3.1kg의 신생아가 호흡곤란으로 NICU에서 12일 치료받았다면, 일당 3만원을 가정할 때 10일형은 30만원, 30일형·60일형은 각각 36만원을 검토합니다."
     },
     {
       "id": 32,
@@ -1110,13 +1244,16 @@ window.COVERAGE_CATALOG = {
       "term": "공시 확인 조건: 전기납 6세만기",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=627",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "2천만원",
       "maxNote": "뇌성마비진단, 전기납 6세만기.",
       "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
       "enrollment": "태아 가입 설계에서 함께 검토 가능. 일부 담보는 임신 22주 이내만 가입 가능하며 이 담보의 정확한 마감 및 출생 후 가입 가능 여부는 해당 상품의 인수기준을 확인합니다.",
-      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd"
+      "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "운동 발달 지연만으로는 확정할 수 없고 전문의의 진단확정이 중요합니다."
     },
     {
       "id": 33,
@@ -1125,7 +1262,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "보험료 검토",
       "keywords": "감염병,장염,로타바이러스,RSV,폐렴,수두,독감",
-      "summary": "로타바이러스장염과 호흡기세포융합바이러스(RSV) 감염증을 각각 보장하는 진단 담보입니다.",
+      "summary": "로타바이러스장염과 호흡기세포융합바이러스(RSV) 감염증을 각각 보장하는 진단 담보입니다. (대표 대상·상황: 로타바이러스장염, RSV 감염증)",
       "checks": [
         "두 질병 각각 최초 1회",
         "실제 가입한 로타바이러스장염·RSV 감염증 담보의 가입금액 확인",
@@ -1142,11 +1279,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=630",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "로타 30만원 · RSV 10만원",
       "maxNote": "어린이특정감염병진단Ⅱ 각각, 5년납 10세만기.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "RSV 감염 확진 시 해당 담보 가입 여부와 약관 진단 요건을 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 34,
@@ -1155,7 +1296,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "보험료 검토",
       "keywords": "중이염,귀,염증,어린이",
-      "summary": "약관의 특정환경성및생활질환 분류표에 따른 중이염으로 확진되면 최초 1회 가입금액을 지급합니다.",
+      "summary": "약관의 특정환경성및생활질환 분류표에 따른 중이염으로 확진되면 최초 1회 가입금액을 지급합니다. (대표 대상·상황: 중이염)",
       "checks": [
         "약관 별표160의 중이염 대상 질환 해당 여부",
         "의사의 진단확정 및 객관적인 검사·의무기록 근거",
@@ -1171,12 +1312,16 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "3만원",
       "maxNote": "특정환경성및생활질환진단(중이염보장). 최초 1회 한도는 약관 기준.",
       "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
-      "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=714"
+      "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=714",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "중이염 치료를 받은 경우 별도 진단비 또는 치료비 활성 조건과 지급 횟수를 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 35,
@@ -1202,11 +1347,15 @@ window.COVERAGE_CATALOG = {
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=616",
-      "verified": true,
+      "verified": false,
       "maxStatus": "verified-public",
       "maxAmount": "8천만원",
       "maxNote": "다발성소아암진단.",
-      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950"
+      "maxSourceUrl": "https://www.hi.co.kr/serviceAction.do?menuId=100950",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "소아 백혈병 확진 시 약관상 소아암 해당 여부와 일반암 담보를 함께 검토합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 36,
@@ -1233,7 +1382,11 @@ window.COVERAGE_CATALOG = {
       "premium": "설계서 확인 후 입력",
       "verified": false,
       "maxStatus": "unconfirmed",
-      "maxNote": "별도 단일 담보가 아닌 수술 종류에 관한 검토 항목입니다. 실제 가입한 질병수술 또는 특정질병수술 담보의 명칭과 가입 한도를 확인해야 합니다."
+      "maxNote": "별도 단일 담보가 아닌 수술 종류에 관한 검토 항목입니다. 실제 가입한 질병수술 또는 특정질병수술 담보의 명칭과 가입 한도를 확인해야 합니다.",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "편도 수술을 받은 경우 질병수술비·종별수술비·호흡기 수술 특약에서 확인할 조건을 따로 정리합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 37,
@@ -1242,7 +1395,7 @@ window.COVERAGE_CATALOG = {
       "type": "어린이 일반",
       "topic": "지급 조건",
       "keywords": "치과치료 치아치료 치아 충치 레진 크라운 신경치료 교정 치아교정 부정교합 Angle 앵글 1급 2급 3급 주걱턱 무턱 덧니 영구치 발치 치아촬영 엑스레이 파노라마",
-      "summary": "Hi2607에서 확인되는 치과 관련 교정 보장은 부정교합치료(6-50)와 교정치료(6-77)라는 별도 특약입니다. 전자는 특정 부정교합 진단에 대한 정액 보장이고, 후자는 부정교합 진단·교정장치 치료·질병 또는 상해로 인한 급여 치아촬영을 구분해 지급합니다. 일반 충치치료비를 모두 보장하는 치아보험은 아닙니다.",
+      "summary": "Hi2607에서 확인되는 치과 관련 교정 보장은 부정교합치료(6-50)와 교정치료(6-77)라는 별도 특약입니다. 전자는 특정 부정교합 진단에 대한 정액 보장이고, 후자는 부정교합 진단·교정장치 치료·질병 또는 상해로 인한 급여 치아촬영을 구분해 지급합니다. 일반 충치치료비를 모두 보장하는 치아보험은 아닙니다. (대표 대상·상황: Angle Ⅱ·Ⅲ급 부정교합)",
       "checks": [
         "부정교합치료(6-50): 보험나이 6세 계약해당일 이후 Angle Ⅱ급 또는 Ⅲ급으로 교정 필요 진단을 받으면 가입금액을 최초 1회 지급합니다. 단순치열교정은 제외됩니다.",
         "교정치료(6-77): 보험나이 6세 계약해당일 이후 Angle Ⅱ·Ⅲ급 교정 필요 진단 시 150만원, 약관상 교정치료 시 150만원을 각각 최초 1회 지급합니다.",
@@ -1261,7 +1414,7 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "verified": true,
+      "verified": false,
       "maxStatus": "unconfirmed",
       "maxNote": "교정치료(6-77)의 약관상 고정 지급액은 진단 150만원, 치료 150만원, 촬영 1회 5천원입니다. 부정교합치료(6-50)는 계약 가입금액을 지급하는 별도 특약이며 최대 가입 가능액 및 동시 가입 여부는 미확인입니다. 고정 지급액은 가입한도와 동일한 개념이 아닙니다.",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=733",
@@ -1354,7 +1507,11 @@ window.COVERAGE_CATALOG = {
             }
           ]
         }
-      ]
+      ],
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "예: 보험나이 8세에 Angle Ⅲ급 교정 필요 진단 후 약관상 장치를 처음 장착한 아이가 교정치료(6-77)에 가입했다면 각 지급조건 충족 시 진단 150만원 + 치료 150만원, 총 300만원을 검토할 수 있습니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 38,
@@ -1373,17 +1530,20 @@ window.COVERAGE_CATALOG = {
       "example": "가입금액 100만원 가정 시 출생 체중 2,400g은 50만원, 1,900g은 50만원+100만원=150만원을 검토합니다. 실제 가입금액 및 지급 요건 충족 전제.",
       "source": "현대해상 굿앤굿어린이종합보험Q(Hi2607) 1·3종, PDF 378–379쪽",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=378",
-      "verified": true,
+      "verified": false,
       "maxStatus": "unconfirmed",
       "maxNote": "공개 가격계산기에서 출생 전용 담보 최대 입력 범위를 확인하지 못했습니다. 약관의 체중별 지급률은 최대 가입금액이 아닙니다. 현대해상 인수 기준표 확인이 필요합니다.",
       "enrollment": "출생 전 태아전용 특약. 임신 22주 이내 우선 검토(공개 설계 안내 기준 22주 6일); 정확한 담보별 마감·고지·인수조건은 GA 기준 확인.",
       "enrollmentUrl": "https://mdirect.hi.co.kr/service.do?m=59b23105bd",
-      "term": "출생일부터 1년 보장 · 태아납 또는 전기납 12회차 (공개 설계 안내, 실제 설계서 확인)"
+      "term": "출생일부터 1년 보장 · 태아납 또는 전기납 12회차 (공개 설계 안내, 실제 설계서 확인)",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "가입금액 100만원 가정 시 출생 체중 2,400g은 50만원, 1,900g은 50만원+100만원=150만원을 검토합니다."
     },
     {
       "id": 39,
       "name": "간병인사용질병입원일당Ⅷ(1~180일) · 간호·간병통합서비스",
-      "category": "입원·통원",
+      "category": "입원일당",
       "type": "어린이 일반",
       "topic": "지급 조건",
       "keywords": "간호간병 간호간병통합서비스 간병인 간병비 간병일당 요양병원 의원 재활병동 일반병동 공동간병 보호자 질병",
@@ -1400,7 +1560,7 @@ window.COVERAGE_CATALOG = {
       "opinion": "",
       "source": "현대해상 굿앤굿어린이종합보험Q(Hi2607) 1·3종, PDF 449–454쪽",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=449",
-      "verified": true,
+      "verified": false,
       "medical": "간병인 사용은 유상 간병 서비스의 실제 이용을, 통합서비스는 병원 지정 병동의 서비스 이용을 기준으로 하는 별도 보장입니다.",
       "example": "일당 3만원인 통합서비스 보장에 가입했다면 통합병동 7일 실제 이용 시 다른 지급요건을 충족할 경우 21만원을 검토합니다.",
       "condition": "질병의 직접적인 치료 목적 입원 중 약관에서 인정한 서비스를 실제 사용한 날을 기준으로 합니다.",
@@ -1479,12 +1639,16 @@ window.COVERAGE_CATALOG = {
             }
           ]
         }
-      ]
+      ],
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "일당 3만원인 통합서비스 보장에 가입했다면 통합병동 7일 실제 이용 시 다른 지급요건을 충족할 경우 21만원을 검토합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 40,
       "name": "간병인사용상해입원일당Ⅷ(1~180일) · 간호·간병통합서비스",
-      "category": "입원·통원",
+      "category": "입원일당",
       "type": "어린이 일반",
       "topic": "지급 조건",
       "keywords": "간호간병 간호간병통합서비스 간병인 간병비 간병일당 요양병원 의원 재활병동 일반병동 공동간병 보호자 상해",
@@ -1501,7 +1665,7 @@ window.COVERAGE_CATALOG = {
       "opinion": "",
       "source": "현대해상 굿앤굿어린이종합보험Q(Hi2607) 1·3종, PDF 147–152쪽",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=147",
-      "verified": true,
+      "verified": false,
       "medical": "간병인 사용은 유상 간병 서비스의 실제 이용을, 통합서비스는 병원 지정 병동의 서비스 이용을 기준으로 하는 별도 보장입니다.",
       "example": "일당 3만원인 통합서비스 보장에 가입했다면 통합병동 7일 실제 이용 시 다른 지급요건을 충족할 경우 21만원을 검토합니다.",
       "condition": "상해의 직접적인 치료 목적 입원 중 약관에서 인정한 서비스를 실제 사용한 날을 기준으로 합니다.",
@@ -1580,7 +1744,11 @@ window.COVERAGE_CATALOG = {
             }
           ]
         }
-      ]
+      ],
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "일당 3만원인 통합서비스 보장에 가입했다면 통합병동 7일 실제 이용 시 다른 지급요건을 충족할 경우 21만원을 검토합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 41,
@@ -1608,9 +1776,12 @@ window.COVERAGE_CATALOG = {
       "term": "출생일부터 1년 보장 · 태아납 또는 전기납 12회차 (공개 설계 안내, 실제 설계서 확인)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=380",
-      "verified": true,
+      "verified": false,
       "maxStatus": "unconfirmed",
-      "maxNote": "해당 담보의 최대 가입금액 및 신뢰 가능한 가입 예시 미확인. GA 인수기준 및 설계서 확인 필요."
+      "maxNote": "해당 담보의 최대 가입금액 및 신뢰 가능한 가입 예시 미확인. GA 인수기준 및 설계서 확인 필요.",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "임신 30주에 출생했다면 체중과 별개로 이 담보를 검토합니다."
     },
     {
       "id": 42,
@@ -1638,9 +1809,12 @@ window.COVERAGE_CATALOG = {
       "term": "출생일부터 1년 보장 · 태아납 또는 전기납 12회차 (공개 설계 안내, 실제 설계서 확인)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=381",
-      "verified": true,
+      "verified": false,
       "maxStatus": "unconfirmed",
-      "maxNote": "해당 담보의 최대 가입금액 및 신뢰 가능한 가입 예시 미확인. GA 인수기준 및 설계서 확인 필요."
+      "maxNote": "해당 담보의 최대 가입금액 및 신뢰 가능한 가입 예시 미확인. GA 인수기준 및 설계서 확인 필요.",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "신생아 선별검사 후 선천성 갑상선기능저하증을 확진했다면 해당 코드와 진단일을 확인합니다."
     },
     {
       "id": 43,
@@ -1649,7 +1823,7 @@ window.COVERAGE_CATALOG = {
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "태아 신생아 선천성 두상변형 장두증 사두증 쏠린머리증 두개골유합 Q67.2 Q67.3 Q75.0 헬멧",
-      "summary": "생후 1년 이내 약관상 선천변형두상으로 확진되면 최초 1회 가입금액을 지급합니다.",
+      "summary": "생후 1년 이내 약관상 선천변형두상으로 확진되면 최초 1회 가입금액을 지급합니다. (대표 대상·상황: 장두증(Q67.2), 쏠린머리증(Q67.3), 두개골유합(Q75.0))",
       "checks": [
         "별표186 대상: 장두증(Q67.2), 쏠린머리증(Q67.3), 두개골유합(Q75.0).",
         "의사의 신체계측 평가와 영상검사 등 진단 근거를 확인합니다.",
@@ -1669,11 +1843,14 @@ window.COVERAGE_CATALOG = {
       "term": "태아납 1년만기 (공개 가입예시)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=546",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 100세 만기 플랜 공개 제안서의 태아납 1년만기 가입예시입니다. 최대액 미확인.",
       "exampleAmount": "50만원",
-      "maxSourceUrl": "https://ilabs.im/guide/sources/hd-2607-100-a"
+      "maxSourceUrl": "https://ilabs.im/guide/sources/hd-2607-100-a",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "Q67.2 · Q67.3 · Q75.0",
+      "claimLine": "생후 4개월에 Q67.3으로 진단받았다면 진료기록·검사결과와 진단일을 확인합니다."
     },
     {
       "id": 44,
@@ -1702,11 +1879,14 @@ window.COVERAGE_CATALOG = {
       "term": "전기납 20세만기 (공개 가입예시)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=633",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 100세 신생아플랜 공개 설계안의 해당 담보 예시(20세만기)이며 최대액 미확인.",
       "exampleAmount": "일 1만원",
-      "maxSourceUrl": "https://insulab.co.kr/page/page.asp?bid=board19&cate=twin&category=&uid=3726"
+      "maxSourceUrl": "https://insulab.co.kr/page/page.asp?bid=board19&cate=twin&category=&uid=3726",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "선천성 심장기형 치료로 10일 입원하고 일당 1만원을 가입했다면 요건 충족 시 10만원을 검토합니다."
     },
     {
       "id": 45,
@@ -1715,7 +1895,7 @@ window.COVERAGE_CATALOG = {
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "태아 선천성 선천이상 특정 다발성 혀유착증 부이개 구순구개열 수술 연간 1회",
-      "summary": "특정선천이상Ⅱ 및 다발성선천이상Ⅱ로 치료 목적 수술을 받으면 가입한 세부 보장마다 연간 1회 가입금액을 지급합니다.",
+      "summary": "특정선천이상Ⅱ 및 다발성선천이상Ⅱ로 치료 목적 수술을 받으면 가입한 세부 보장마다 연간 1회 가입금액을 지급합니다. (대표 대상·상황: 혀유착증(Q38.1), 부이개(Q17.0))",
       "checks": [
         "특정 및 다발성 보장 각각 연간 1회 지급. 계약해당일 기준의 보험연도이며 달력연도와 다릅니다.",
         "다발성 7개: 혀유착증(Q38.1), 대설증(Q38.2), 기타 혀기형(Q38.3), 선천성 비신생물성 모반(Q82.5), 부이개(Q17.0), 선천성 음낭수종(P83.5), 피부의 기타 선천기형(Q82.8).",
@@ -1735,7 +1915,7 @@ window.COVERAGE_CATALOG = {
       "term": "전기납 20세만기 (공개 가입예시)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=648",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 신생아종합형 공개 가입예시. 수술회당형의 기존 공시 최대를 연간형에 적용하지 않았습니다.",
       "exampleAmount": "특정 100만원 · 다발성 10만원",
@@ -1763,7 +1943,10 @@ window.COVERAGE_CATALOG = {
           ],
           "note": "각 보장의 실제 가입 여부, 인수 및 동시 가입 기준에 따릅니다."
         }
-      ]
+      ],
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "Q38.1 · Q17.0",
+      "claimLine": "특정선천이상 연간 1회형 100만원 가입자가 같은 보험연도에 해당 수술을 2회 받았다면 한 번만 지급되는 구조입니다."
     },
     {
       "id": 46,
@@ -1792,11 +1975,14 @@ window.COVERAGE_CATALOG = {
       "term": "전기납 20세만기 (공개 가입예시)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=650",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 1종 공개 제안서의 최초 1회한 가입예시. 최대액 미확인.",
       "exampleAmount": "200만원",
-      "maxSourceUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=9"
+      "maxSourceUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=9",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "특정선천이상 수술비 200만원 가입 시 첫 지급요건 충족 수술 200만원, 동일 담보의 후속 수술은 지급하지 않는 구조입니다."
     },
     {
       "id": 47,
@@ -1805,7 +1991,7 @@ window.COVERAGE_CATALOG = {
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "태아 선천포함 종수술 다발성선천이상 수술비 Q 1종 2종 3종 4종 5종 6종 혀유착증 잠복고환",
-      "summary": "다발성선천이상Ⅱ 외 질병은 선천포함 1~5종 수술분류표에 따라 지급하고, 다발성선천이상Ⅱ 수술은 별도 세부 보장으로 지급합니다.",
+      "summary": "다발성선천이상Ⅱ 외 질병은 선천포함 1~5종 수술분류표에 따라 지급하고, 다발성선천이상Ⅱ 수술은 별도 세부 보장으로 지급합니다. (대표 대상·상황: 혀유착증(Q38.1): 별도 세부 보장)",
       "checks": [
         "1~5종은 별표153 수술분류표(선천포함) 해당 수술을 기준으로 합니다.",
         "다발성선천이상Ⅱ는 별표154의 7개 질환을 별도 보장하며 수술 1회당 해당 가입금액을 지급합니다.",
@@ -1825,20 +2011,23 @@ window.COVERAGE_CATALOG = {
       "term": "20년납 100세만기 (공개 가입예시)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=651",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "2026.09.07 Hi2607 공개 제안서의 종별 예시. 최대 가입금액 및 세트 가입 조건은 별도 확인.",
       "exampleAmount": "1종 20만 · 2종 50만 · 3종 200만 · 4·5종 각 500만 · 다발성 10만원",
-      "maxSourceUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=8"
+      "maxSourceUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=8",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "Q38.1",
+      "claimLine": "혀유착증 치료 수술의 경우 일반 1~5종이 아니라 별도의 다발성선천이상Ⅱ 세부 보장 해당 여부를 검토합니다."
     },
     {
       "id": 48,
       "name": "출산전특정태아이상진단(산모)",
-      "category": "태아·출생",
+      "category": "산모특약(모성자특약)",
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "태아 산모 출산전 진단 기형아 검사 선별검사 이상소견 O28 태아성장불량 O36.5",
-      "summary": "산모가 임신 중 약관에 해당하는 출산 전 태아 이상으로 최초 확진되면 가입금액을 지급하는 모성 특약입니다.",
+      "summary": "산모가 임신 중 약관에 해당하는 출산 전 태아 이상으로 최초 확진되면 가입금액을 지급하는 모성 특약입니다. (대표 대상·상황: 산전 선별검사 이상소견(O28), 태아성장불량 관련 산모관리(O36.5))",
       "checks": [
         "피보험자는 어린이가 아니라 임신한 산모입니다.",
         "별표63 대상 및 진단확정 확인: 산모의 출산 전 선별검사 이상소견(O28), 태아성장불량 관련 산모관리(O36.5).",
@@ -1858,20 +2047,23 @@ window.COVERAGE_CATALOG = {
       "term": "계약일~분만시 (산모 특약)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=761",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 산모 만 38세 공개 설계예시. 최대액 미확인.",
       "exampleAmount": "20만원",
-      "maxSourceUrl": "https://ilabs.im/"
+      "maxSourceUrl": "https://ilabs.im/",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "O28 · O36.5",
+      "claimLine": "검사 후 O28로 진단확정된 경우 결과지와 진단서로 지급사유를 확인합니다."
     },
     {
       "id": 49,
       "name": "선별검사이상소견후융모막및양수검사지원비(최초1회한)",
-      "category": "태아·출생",
+      "category": "산모특약(모성자특약)",
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "태아 산모 산전 기형아 검사 니프티 NIPT O28 융모막검사 양수검사 확진검사 12주",
-      "summary": "산전 선별검사 결과 태아 이상소견으로 진단확정되고 그에 따라 융모막검사 또는 양수검사를 받았을 때 최초 1회 가입금액을 지급합니다.",
+      "summary": "산전 선별검사 결과 태아 이상소견으로 진단확정되고 그에 따라 융모막검사 또는 양수검사를 받았을 때 최초 1회 가입금액을 지급합니다. (대표 대상·상황: 산전 선별검사 이상소견(O28) 후 양수검사·융모막검사)",
       "checks": [
         "피보험자는 임신한 산모이며 O28에 해당하는 태아 관련 이상소견 확진이 필요합니다.",
         "이상소견을 근거로 실제 융모막검사 또는 양수검사를 받아야 합니다.",
@@ -1891,20 +2083,23 @@ window.COVERAGE_CATALOG = {
       "term": "계약일~분만시 (산모 특약)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=784",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 산모 만 38세 공개 설계예시. 최대액 미확인.",
       "exampleAmount": "70만원",
-      "maxSourceUrl": "https://ilabs.im/"
+      "maxSourceUrl": "https://ilabs.im/",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "O28",
+      "claimLine": "선별검사 이상소견으로 확진 후 의사의 판단에 따라 양수검사를 시행한 사례라면 지급 요건을 검토합니다."
     },
     {
       "id": 50,
       "name": "다운증후군출산(산모)",
-      "category": "태아·출생",
+      "category": "산모특약(모성자특약)",
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "태아 산모 염색체 다운증후군 Q90 21번 삼염색체 선천장해 3종 출산",
-      "summary": "임신한 산모가 출산한 자녀가 계약일부터 1년 이내 다운증후군(Q90)으로 확진되면 최초 1회 가입금액을 지급합니다.",
+      "summary": "임신한 산모가 출산한 자녀가 계약일부터 1년 이내 다운증후군(Q90)으로 확진되면 최초 1회 가입금액을 지급합니다. (대표 대상·상황: 다운증후군(Q90))",
       "checks": [
         "피보험자는 임신 중인 산모. 계약일로부터 1년 내 출생 자녀의 확진이 필요합니다.",
         "가입 당시 임신과정 또는 산전검사에서 다운증후군 가능성이 발견되었거나 진단받은 이력이 있으면 이 특약은 지급하지 않습니다.",
@@ -1923,11 +2118,14 @@ window.COVERAGE_CATALOG = {
       "term": "계약일부터 1년 (산모 특약)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=775",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 산모 만 38세 공개 설계예시. 최대액 미확인.",
       "exampleAmount": "2천만원",
-      "maxSourceUrl": "https://ilabs.im/"
+      "maxSourceUrl": "https://ilabs.im/",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "Q90",
+      "claimLine": "출생 후 Q90 진단이 확정된 경우 산모특약 계약기간과 가입 전 검사 이력을 대조합니다."
     },
     {
       "id": 51,
@@ -1936,7 +2134,7 @@ window.COVERAGE_CATALOG = {
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "태아 어린이 선천성 장애 장애인등록 지체 뇌병변 시각 청각 언어 지적 자폐성 정신 장애",
-      "summary": "약관상 8대 장애가 발생해 장애인 또는 심한 장애인으로 등록되면 가입한 해당 보장의 진단금을 최초 1회 지급합니다.",
+      "summary": "약관상 8대 장애가 발생해 장애인 또는 심한 장애인으로 등록되면 가입한 해당 보장의 진단금을 최초 1회 지급합니다. (대표 대상·상황: 청각·시각·지체장애 등)",
       "checks": [
         "약관상 8대 장애: 지체·뇌병변·시각·청각·언어·지적·자폐성·정신장애.",
         "장애인복지법에 따른 등록을 요건으로 하며 단순 진단만으로는 지급되지 않습니다.",
@@ -1956,11 +2154,14 @@ window.COVERAGE_CATALOG = {
       "term": "전기납 30세만기 (공개 가입예시)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=654",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 100세 신생아플랜에 포함된 30세만기 가입예시. 최대액 미확인.",
       "exampleAmount": "장애 300만원 · 심한장애 300만원",
-      "maxSourceUrl": "https://insulab.co.kr/page/page.asp?bid=board19&cate=twin&category=&uid=3726"
+      "maxSourceUrl": "https://insulab.co.kr/page/page.asp?bid=board19&cate=twin&category=&uid=3726",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "청각장애로 진단 후 장애인 등록이 완료된 경우 해당 세부 보장에 대한 지급 요건을 확인합니다."
     },
     {
       "id": 52,
@@ -1969,7 +2170,7 @@ window.COVERAGE_CATALOG = {
       "type": "태아·출생 관련",
       "topic": "지급 조건",
       "keywords": "태아 어린이 선천 난청 청각장애 인공와우 달팽이관 이식 수술",
-      "summary": "보험기간 중 상해나 질병으로 약관상 인공와우 이식수술을 받으면 최초 1회 가입금액을 지급합니다.",
+      "summary": "보험기간 중 상해나 질병으로 약관상 인공와우 이식수술을 받으면 최초 1회 가입금액을 지급합니다. (대표 대상·상황: 인공와우 이식수술)",
       "checks": [
         "실제 인공와우 이식수술을 받았는지 확인합니다.",
         "약관에서 정한 건강보험 요양급여·의료급여 인공와우 대상 기준 적용. 수술 당시 기준 및 약관 예외를 확인합니다.",
@@ -1988,11 +2189,723 @@ window.COVERAGE_CATALOG = {
       "term": "전기납 20세만기 (공개 가입예시)",
       "premium": "실제 가입설계서 확인",
       "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=689",
-      "verified": true,
+      "verified": false,
       "maxStatus": "example-only",
       "maxNote": "Hi2607 1종 공개 가입제안서의 예시. 최대액 미확인.",
       "exampleAmount": "500만원",
-      "maxSourceUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=9"
+      "maxSourceUrl": "https://gginsu.cafe24.com/pdf/202609071034120251.pdf#page=9",
+      "reviewStatus": "기존 V9 약관 요약 참고 · 이번 원문 재대조 미완료",
+      "codes": "",
+      "claimLine": "소아가 선천성 난청 진단 후 실제 인공와우 이식수술을 받았다면 해당 수술 및 급여 대상 기준을 확인합니다."
+    },
+    {
+      "id": 100,
+      "name": "임신·출산질환수술비 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "임신·출산질환수술비",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 101,
+      "name": "임신·출산질환입원일당 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "임신·출산질환입원일당",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 102,
+      "name": "임신중독증진단비 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "임신중독증진단비",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 103,
+      "name": "임신성당뇨병진단비 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "임신성당뇨병진단비",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 104,
+      "name": "태반조기박리진단비 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "태반조기박리진단비",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 105,
+      "name": "전치태반진단비 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "전치태반진단비",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 106,
+      "name": "산후출혈진단비 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "산후출혈진단비",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 107,
+      "name": "자궁외임신수술비 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "자궁외임신수술비",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 108,
+      "name": "모성사망 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "모성사망",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 109,
+      "name": "임신·출산질환중환자실입원일당 (검토 후보)",
+      "category": "산모특약(모성자특약)",
+      "type": "태아·출생 관련",
+      "topic": "약관 확인",
+      "keywords": "임신·출산질환중환자실입원일당",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 110,
+      "name": "상해 상급종합병원 입원일당 (검토 후보)",
+      "category": "입원일당",
+      "type": "입원 관련",
+      "topic": "약관 확인",
+      "keywords": "상해 상급종합병원 입원일당",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 111,
+      "name": "질병 상급종합병원 입원일당 (검토 후보)",
+      "category": "입원일당",
+      "type": "입원 관련",
+      "topic": "약관 확인",
+      "keywords": "질병 상급종합병원 입원일당",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 112,
+      "name": "상해 1인실 입원일당 (검토 후보)",
+      "category": "입원일당",
+      "type": "입원 관련",
+      "topic": "약관 확인",
+      "keywords": "상해 1인실 입원일당",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 113,
+      "name": "질병 1인실 입원일당 (검토 후보)",
+      "category": "입원일당",
+      "type": "입원 관련",
+      "topic": "약관 확인",
+      "keywords": "질병 1인실 입원일당",
+      "summary": "해당 상품의 실제 담보 존재 여부와 지급 조건을 원문 확인 후 확정할 항목입니다.",
+      "checks": [
+        "실제 판매 담보명, 가입 가능 시기, 지급 조건 및 제외 사유 확인 필요"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 Hi2607 원문 확인 필요",
+      "verified": false,
+      "reviewStatus": "미확인 후보 · 보장 확정 아님",
+      "claimLine": "원문 확인 후 작성",
+      "codes": "",
+      "enrollment": "미확인",
+      "amount": "미확인",
+      "term": "미확인",
+      "premium": "미확인",
+      "maxStatus": "unknown",
+      "maxNote": "미확인",
+      "example": "원문 확인 후 작성"
+    },
+    {
+      "id": 201,
+      "name": "항암약물치료 (개별 검토)",
+      "category": "암 진단·치료",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "항암약물치료",
+      "summary": "항암제를 투여하여 암을 직접 치료하는 보장 유형입니다.",
+      "checks": [
+        "약제 범위, 호르몬·면역치료 포함 여부 및 지급 횟수",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "현대해상 굿앤굿어린이종합보험Q(Hi2607) 1·3종, PDF 363–365, 367–369쪽",
+      "medical": "항암제를 투여하여 암을 직접 치료하는 보장 유형입니다.",
+      "example": "백혈병 또는 대장암에 항암제를 투여한 경우.",
+      "condition": "약제 범위, 호르몬·면역치료 포함 여부 및 지급 횟수",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "기존 자료 참고 · 개별 약관 재대조 필요",
+      "codes": "",
+      "claimLine": "백혈병 또는 대장암에 항암제를 투여한 경우.",
+      "sourceUrl": "https://www.hi.co.kr/FileActionServlet/preview/0/data/202607/8353596e5db19033fb2c27e38872eb5f.pdf#page=363"
+    },
+    {
+      "id": 202,
+      "name": "세기조절방사선치료(IMRT) (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "세기조절방사선치료(IMRT)",
+      "summary": "방사선의 세기를 조절해 종양에 집중 조사하는 치료입니다.",
+      "checks": [
+        "IMRT 인정 기준 및 실제 시행 기록",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "방사선의 세기를 조절해 종양에 집중 조사하는 치료입니다.",
+      "example": "두경부암에 IMRT를 시행한 경우.",
+      "condition": "IMRT 인정 기준 및 실제 시행 기록",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "두경부암에 IMRT를 시행한 경우."
+    },
+    {
+      "id": 203,
+      "name": "표적항암약물허가치료 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "표적항암약물허가치료",
+      "summary": "암세포의 특정 분자 표적을 겨냥하는 약물치료입니다.",
+      "checks": [
+        "허가 적응증, 약제 및 인정 사용 범위",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "암세포의 특정 분자 표적을 겨냥하는 약물치료입니다.",
+      "example": "HER2 양성 유방암에 트라스투주맙을 투여한 경우.",
+      "condition": "허가 적응증, 약제 및 인정 사용 범위",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "HER2 양성 유방암에 트라스투주맙을 투여한 경우."
+    },
+    {
+      "id": 204,
+      "name": "CAR-T(카티)항암치료 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "CAR-T(카티)항암치료",
+      "summary": "유전적으로 변형한 T세포를 이용하는 세포치료입니다.",
+      "checks": [
+        "허가 적응증, 연령, 약제 및 실제 투여 조건",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "유전적으로 변형한 T세포를 이용하는 세포치료입니다.",
+      "example": "재발·불응성 B세포 급성림프모구백혈병에 CAR-T 치료를 시행한 경우.",
+      "condition": "허가 적응증, 연령, 약제 및 실제 투여 조건",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "재발·불응성 B세포 급성림프모구백혈병에 CAR-T 치료를 시행한 경우."
+    },
+    {
+      "id": 205,
+      "name": "암수술 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "암수술",
+      "summary": "암의 직접 치료 목적 수술에 대한 보장 유형입니다.",
+      "checks": [
+        "수술 정의, 직접 치료, 암 분류 및 지급 횟수",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "암의 직접 치료 목적 수술에 대한 보장 유형입니다.",
+      "example": "대장암으로 종양 절제술을 받은 경우.",
+      "condition": "수술 정의, 직접 치료, 암 분류 및 지급 횟수",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "대장암으로 종양 절제술을 받은 경우."
+    },
+    {
+      "id": 206,
+      "name": "항암중입자치료 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "항암중입자치료",
+      "summary": "탄소이온 등 중입자를 이용해 종양을 조사하는 치료입니다.",
+      "checks": [
+        "중입자 정의, 치료기관 및 국내외 치료 인정 여부",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "탄소이온 등 중입자를 이용해 종양을 조사하는 치료입니다.",
+      "example": "전립선암에 탄소이온 방사선치료를 시행한 경우.",
+      "condition": "중입자 정의, 치료기관 및 국내외 치료 인정 여부",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "전립선암에 탄소이온 방사선치료를 시행한 경우."
+    },
+    {
+      "id": 207,
+      "name": "항암양성자치료 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "항암양성자치료",
+      "summary": "양성자 빔을 이용해 종양을 조사하는 치료입니다.",
+      "checks": [
+        "양성자치료 정의, 치료기관 및 지급 횟수",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "양성자 빔을 이용해 종양을 조사하는 치료입니다.",
+      "example": "소아 뇌종양에 양성자치료를 시행한 경우.",
+      "condition": "양성자치료 정의, 치료기관 및 지급 횟수",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "소아 뇌종양에 양성자치료를 시행한 경우."
+    },
+    {
+      "id": 208,
+      "name": "암주요치료비 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "암주요치료비",
+      "summary": "암수술·항암약물·항암방사선 등 계약에서 정한 주요 치료를 대상으로 하는 보장 유형입니다.",
+      "checks": [
+        "치료별 지급 여부, 연간 한도, 보장기간 및 병원 제한",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "암수술·항암약물·항암방사선 등 계약에서 정한 주요 치료를 대상으로 하는 보장 유형입니다.",
+      "example": "암 확진 후 종양 절제술 또는 항암치료를 받은 경우.",
+      "condition": "치료별 지급 여부, 연간 한도, 보장기간 및 병원 제한",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "암 확진 후 종양 절제술 또는 항암치료를 받은 경우."
+    },
+    {
+      "id": 210,
+      "name": "허혈성심장질환진단비 (검토 후보)",
+      "category": "뇌·심장",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "허혈성심장질환진단비",
+      "summary": "허혈성심장질환(협심증, 급성심근경색 등)의 진단을 대상으로 하는 보장 유형입니다.",
+      "checks": [
+        "질병분류표, 진단 기준 및 가입 가능 여부",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "허혈성심장질환(협심증, 급성심근경색 등)의 진단을 대상으로 하는 보장 유형입니다.",
+      "example": "관상동맥 검사 등으로 협심증이 확정 진단된 경우.",
+      "condition": "질병분류표, 진단 기준 및 가입 가능 여부",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "I20–I25 (일반 분류 참고, 약관 범위 미확정)",
+      "claimLine": "관상동맥 검사 등으로 협심증이 확정 진단된 경우."
+    },
+    {
+      "id": 212,
+      "name": "뇌심혈관수술비 (검토 후보)",
+      "category": "뇌·심장",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "뇌심혈관수술비",
+      "summary": "계약에서 정한 뇌혈관·심장질환의 직접 치료 목적 수술을 대상으로 하는 보장 유형입니다.",
+      "checks": [
+        "대상 질환, 수술 정의, 혈관중재술 포함 여부",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "계약에서 정한 뇌혈관·심장질환의 직접 치료 목적 수술을 대상으로 하는 보장 유형입니다.",
+      "example": "뇌동맥류 결찰술 또는 관상동맥우회술을 받은 경우.",
+      "condition": "대상 질환, 수술 정의, 혈관중재술 포함 여부",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "뇌동맥류 결찰술 또는 관상동맥우회술을 받은 경우."
+    },
+    {
+      "id": 213,
+      "name": "순환계주요치료비 (검토 후보)",
+      "category": "뇌·심장",
+      "type": "어린이 일반",
+      "topic": "지급 조건",
+      "keywords": "순환계주요치료비",
+      "summary": "계약에서 정한 순환계질환과 주요 치료를 대상으로 하는 보장 유형입니다.",
+      "checks": [
+        "수술·혈전용해·혈전제거·중환자실 등 실제 포함 항목, 연간 한도",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "children",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "계약에서 정한 순환계질환과 주요 치료를 대상으로 하는 보장 유형입니다.",
+      "example": "급성심근경색으로 관상동맥 중재술을 받은 경우.",
+      "condition": "수술·혈전용해·혈전제거·중환자실 등 실제 포함 항목, 연간 한도",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "태아·출생 후 가입 가능 여부 및 가입 연령 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "I00–I99 (순환계 일반 분류, 보장 범위 아님)",
+      "claimLine": "급성심근경색으로 관상동맥 중재술을 받은 경우."
     }
   ],
   "medical": [],
@@ -2050,7 +2963,11 @@ window.COVERAGE_CATALOG = {
           ],
           "note": "감액 시점·중복 적용 여부는 가입 약관 확인 필요."
         }
-      ]
+      ],
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "가입 예시 1,000만원에서 180일 이내 100만원, 이후 원칙 1,000만원으로 안내됩니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1002,
@@ -2104,7 +3021,11 @@ window.COVERAGE_CATALOG = {
           ],
           "note": ""
         }
-      ]
+      ],
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "공식 안내의 지급 예시는 중증갑상선암 1,000만원, 기타 소액암 각각 200만원입니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1003,
@@ -2135,20 +3056,25 @@ window.COVERAGE_CATALOG = {
       "premium": "설계서 확인 후 입력",
       "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조",
       "exampleAmount": "1,000만원",
-      "maxSourceUrl": "https://www.heungkukdirect.com/health"
+      "maxSourceUrl": "https://www.heungkukdirect.com/health",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "재진단암 1,000만원 예시.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1004,
-      "name": "항암약물·방사선치료 / 통합항암치료",
+      "name": "항암방사선치료 / 통합항암치료 참고",
       "category": "암 진단·치료",
       "type": "성인 일반",
       "topic": "중복 보장",
-      "keywords": "항암,약물,방사선,표적항암,암치료,수술비",
-      "summary": "암의 직접 치료를 위한 항암약물치료 또는 항암방사선치료를 보장합니다. 통합항암약물방사선치료(전이암포함, 1~10종)는 별도 분류형 보장입니다.",
+      "keywords": "항암,약물,방사선,표적항암,암치료,수술비 항암방사선치료",
+      "summary": "암의 직접 치료를 위한 항암약물치료 또는 항암방사선치료를 보장합니다. 통합항암약물방사선치료(전이암포함, 1~10종)는 별도 분류형 보장입니다. 방사선치료 사례를 별도로 검토합니다.",
       "checks": [
         "암 보장개시일 및 해당 항암치료 정의 확인",
         "항암약물·방사선 각각 최초 지급 조건, 통합형은 종별 지급·감액 기준 확인",
-        "통합형 1~10종 분류는 종수술 1~5종 분류와 별개입니다."
+        "통합형 1~10종 분류는 종수술 1~5종 분류와 별개입니다.",
+        "치료 목적, 방사선 정의, 최초·반복 지급 및 유사암 조건"
       ],
       "catalog": "adult",
       "priority": null,
@@ -2182,7 +3108,11 @@ window.COVERAGE_CATALOG = {
           ],
           "note": ""
         }
-      ]
+      ],
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "뇌종양 또는 유방암에 방사선치료를 시행한 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1005,
@@ -2190,12 +3120,13 @@ window.COVERAGE_CATALOG = {
       "category": "암 진단·치료",
       "type": "성인 일반",
       "topic": "보험료 검토",
-      "keywords": "표적항암,면역항암,CAR-T,카티,양성자,중입자",
-      "summary": "표적항암제 중 허가 범위 또는 건강보험심사평가원에서 인정한 사용에 해당하는 약제 치료를 보장하는 특약입니다.",
+      "keywords": "표적항암,면역항암,CAR-T,카티,양성자,중입자 표적항암약물허가치료",
+      "summary": "표적항암제 중 허가 범위 또는 건강보험심사평가원에서 인정한 사용에 해당하는 약제 치료를 보장하는 특약입니다. 대표 검토 대상: 암세포의 특정 분자 표적을 겨냥하는 약물치료입니다.",
       "checks": [
         "해당 암·치료제가 약관상 허가치료 범위에 해당하는지 확인",
         "최초 실제 약물 투여와 지급 횟수 확인",
-        "일반암 보장개시일 90일, 갑상선암·기타피부암 개시일 구분 및 1년 감액·갱신 확인"
+        "일반암 보장개시일 90일, 갑상선암·기타피부암 개시일 구분 및 1년 감액·갱신 확인",
+        "허가 적응증, 약제 및 인정 사용 범위"
       ],
       "catalog": "adult",
       "priority": null,
@@ -2213,7 +3144,11 @@ window.COVERAGE_CATALOG = {
       "premium": "설계서 확인 후 입력",
       "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조",
       "exampleAmount": "5,000만원",
-      "maxSourceUrl": "https://www.heungkukdirect.com/health"
+      "maxSourceUrl": "https://www.heungkukdirect.com/health",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "HER2 양성 유방암에 트라스투주맙을 투여한 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1006,
@@ -2221,12 +3156,13 @@ window.COVERAGE_CATALOG = {
       "category": "뇌·심장",
       "type": "성인 일반",
       "topic": "지급 조건",
-      "keywords": "뇌졸중,뇌출혈,뇌경색,뇌혈관,진단금",
-      "summary": "해당 질환으로 진단 확정된 경우 최초 1회 진단급여금 보장을 확인합니다.",
+      "keywords": "뇌졸중,뇌출혈,뇌경색,뇌혈관,진단금 뇌혈관질환진단비",
+      "summary": "해당 질환으로 진단 확정된 경우 최초 1회 진단급여금 보장을 확인합니다. 대표 검토 대상: 뇌혈관질환(뇌출혈, 뇌경색 등)의 진단을 대상으로 하는 보장 유형입니다.",
       "checks": [
         "최초 진단확정, 대상 질병분류표 및 진단검사 기록 확인",
         "가입 후 90일 미만 및 1년 미만 감액",
-        "진단특약과 2대질병수술특약을 구별"
+        "진단특약과 2대질병수술특약을 구별",
+        "질병분류표, 진단 기준 및 신생아 별도 조건"
       ],
       "catalog": "adult",
       "priority": null,
@@ -2268,7 +3204,11 @@ window.COVERAGE_CATALOG = {
           ],
           "note": ""
         }
-      ]
+      ],
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "I60–I69 (일반 분류 참고, 약관 범위 미확정)",
+      "claimLine": "MRI 등 검사로 뇌경색이 확정 진단된 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1007,
@@ -2297,7 +3237,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1008,
@@ -2305,12 +3249,13 @@ window.COVERAGE_CATALOG = {
       "category": "뇌·심장",
       "type": "성인 일반",
       "topic": "지급 조건",
-      "keywords": "심근경색,협심증,심장,허혈,진단금",
-      "summary": "해당 질환으로 진단 확정된 경우 최초 1회 진단급여금 보장을 확인합니다.",
+      "keywords": "심근경색,협심증,심장,허혈,진단금 허혈성심장질환진단비",
+      "summary": "해당 질환으로 진단 확정된 경우 최초 1회 진단급여금 보장을 확인합니다. 대표 검토 대상: 허혈성심장질환(협심증, 급성심근경색 등)의 진단을 대상으로 하는 보장 유형입니다.",
       "checks": [
         "최초 진단확정, 대상 질병분류표 및 진단검사 기록 확인",
         "가입 후 90일 미만 및 1년 미만 감액",
-        "진단특약과 2대질병수술특약을 구별"
+        "진단특약과 2대질병수술특약을 구별",
+        "질병분류표, 진단 기준 및 가입 가능 여부"
       ],
       "catalog": "adult",
       "priority": null,
@@ -2352,7 +3297,11 @@ window.COVERAGE_CATALOG = {
           ],
           "note": ""
         }
-      ]
+      ],
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "I20–I25 (일반 분류 참고, 약관 범위 미확정)",
+      "claimLine": "관상동맥 검사 등으로 협심증이 확정 진단된 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1009,
@@ -2381,7 +3330,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1010,
@@ -2410,7 +3363,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1011,
@@ -2439,7 +3396,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1012,
@@ -2468,7 +3429,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1013,
@@ -2497,7 +3462,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1014,
@@ -2546,7 +3515,11 @@ window.COVERAGE_CATALOG = {
           ],
           "note": "세부 지급 조건 및 예외는 해당 상품 약관 미대조."
         }
-      ]
+      ],
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "같은 질병으로 재수술할 때도 지급된다고 단정할 수 없습니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1015,
@@ -2554,8 +3527,8 @@ window.COVERAGE_CATALOG = {
       "category": "수술비",
       "type": "성인 일반",
       "topic": "지급 조건",
-      "keywords": "종수술 종별수술 1종 2종 3종 4종 5종 1~3종 1~5종 수술비",
-      "summary": "생명보험의 종별 수술비는 상품의 수술분류표에서 해당 수술에 배정한 종과 가입금액에 따라 보장합니다.",
+      "keywords": "종수술 종별수술 1종 2종 3종 4종 5종 1~3종 1~5종 수술비 백내장수술, 편도절제술, 치핵수술, 손가락 건초염수술, 제왕절개, 비골수술 대장용종제거술, 충수절제술(맹장수술), 자궁근종절제술, 탈장수술 관혈적 디스크수술, 갑상선절제술, 일부 위절제술, 고관절수술, 유방절제술, 인공관절치환술, 복강경 담낭절제술 폐엽절제술, 신장절제술, 간절제술 개심술, 관상동맥우회술(CABG), 심장판막수술, 뇌종양제거술, 장기이식수술",
+      "summary": "생명보험의 종별 수술비는 상품의 수술분류표에서 해당 수술에 배정한 종과 가입금액에 따라 보장합니다. 종별 대표 수술 사례는 아래 참고표를 확인하세요. 제공 이미지의 분류는 해당 상품의 보장 확정이 아닙니다.",
       "checks": [
         "상품별 수술분류표와 1~5종 각각의 가입금액 확인",
         "수술 종류뿐 아니라 절개·내시경·카테터 등 실제 방법과 수술기록 확인",
@@ -2578,6 +3551,36 @@ window.COVERAGE_CATALOG = {
       "referenceStatus": "수술분류표 미확인",
       "detailSections": [
         {
+          "title": "1~5종 대표 수술 사례 (제공 이미지 기준)",
+          "headers": [
+            "종류",
+            "대표 수술 예시"
+          ],
+          "table": [
+            [
+              "1종",
+              "백내장수술, 편도절제술, 치핵수술, 손가락 건초염수술, 제왕절개, 비골수술"
+            ],
+            [
+              "2종",
+              "대장용종제거술, 충수절제술(맹장수술), 자궁근종절제술, 탈장수술"
+            ],
+            [
+              "3종",
+              "관혈적 디스크수술, 갑상선절제술, 일부 위절제술, 고관절수술, 유방절제술, 인공관절치환술, 복강경 담낭절제술"
+            ],
+            [
+              "4종",
+              "폐엽절제술, 신장절제술, 간절제술"
+            ],
+            [
+              "5종",
+              "개심술, 관상동맥우회술(CABG), 심장판막수술, 뇌종양제거술, 장기이식수술"
+            ]
+          ],
+          "note": "사용자 제공 이미지의 상품 미상 예시이며 해당 상품 약관으로 확인되지 않았습니다. 현대해상 Hi2607 기존 요약에서는 탈장 근본수술이 1종으로 기재되는 등 차이가 있습니다. 실제 계약의 수술분류표와 수술 방법을 확인해야 합니다."
+        },
+        {
           "title": "종수술 검토 방법",
           "rows": [
             {
@@ -2595,7 +3598,11 @@ window.COVERAGE_CATALOG = {
           ],
           "note": ""
         }
-      ]
+      ],
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "수술 후 수술기록지와 해당 계약의 수술분류표를 대조하여 종별 지급 여부를 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1016,
@@ -2624,7 +3631,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1017,
@@ -2653,7 +3664,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1018,
@@ -2682,7 +3697,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1019,
@@ -2711,7 +3730,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1020,
@@ -2740,7 +3763,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1021,
@@ -2769,7 +3796,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1022,
@@ -2798,7 +3829,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1023,
@@ -2827,7 +3862,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1024,
@@ -2856,7 +3895,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인"
+      "referenceStatus": "일반 검토 항목 · 특약 가입 가능 여부 미확인",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "증권 및 가입설계서에서 정확한 특약명과 가입금액, 보험기간을 먼저 확인하세요.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1025,
@@ -2885,7 +3928,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조"
+      "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "암진단만으로 모든 보험료가 자동 면제되는 것은 아닙니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1026,
@@ -2938,7 +3985,11 @@ window.COVERAGE_CATALOG = {
           ],
           "note": "공식 원문 미대조로 정확한 금액·일수·동시지급 여부는 기재하지 않습니다."
         }
-      ]
+      ],
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "입원확인서와 병원 진료비 세부내역서에서 서비스 사용일 확인.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1027,
@@ -2967,7 +4018,11 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조"
+      "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "3N5의 N 및 세부 질문은 가입 시 선택하는 고지형별 청약서로 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1028,
@@ -2996,20 +4051,25 @@ window.COVERAGE_CATALOG = {
       "amount": "설계서 확인 후 입력",
       "term": "설계서 확인 후 입력",
       "premium": "설계서 확인 후 입력",
-      "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조"
+      "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "현재 공식 상품명과 고지형을 구별하여 설계서를 확인합니다.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1029,
       "name": "2대질병수술특약Ⅱ",
-      "category": "수술비",
+      "category": "뇌·심장",
       "type": "성인 일반",
       "topic": "지급 조건",
-      "keywords": "2대질병수술특약Ⅱ",
-      "summary": "뇌혈관질환 또는 허혈심장질환의 직접 치료를 위한 수술 관련 보장을 확인합니다.",
+      "keywords": "2대질병수술특약Ⅱ 뇌심혈관수술비",
+      "summary": "뇌혈관질환 또는 허혈심장질환의 직접 치료를 위한 수술 관련 보장을 확인합니다. 대표 검토 대상: 계약에서 정한 뇌혈관·심장질환의 직접 치료 목적 수술을 대상으로 하는 보장 유형입니다.",
       "checks": [
         "약관에서 정한 뇌혈관질환·허혈심장질환 진단과 수술 여부",
         "수술회당 지급 및 동일 수술에 대한 지급 제한 확인",
-        "두 질병의 진단특약과 수술특약을 구분"
+        "두 질병의 진단특약과 수술특약을 구분",
+        "대상 질환, 수술 정의, 혈관중재술 포함 여부"
       ],
       "catalog": "adult",
       "priority": null,
@@ -3027,20 +4087,25 @@ window.COVERAGE_CATALOG = {
       "premium": "설계서 확인 후 입력",
       "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조",
       "exampleAmount": "300만원",
-      "maxSourceUrl": "https://www.heungkukdirect.com/health"
+      "maxSourceUrl": "https://www.heungkukdirect.com/health",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "뇌동맥류 결찰술 또는 관상동맥우회술을 받은 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1030,
       "name": "암수술특약",
-      "category": "수술비",
+      "category": "암 진단·치료",
       "type": "성인 일반",
       "topic": "지급 조건",
-      "keywords": "암수술특약",
-      "summary": "약관상 암의 직접 치료를 목적으로 하는 수술에 대한 보장입니다.",
+      "keywords": "암수술특약 암수술",
+      "summary": "약관상 암의 직접 치료를 목적으로 하는 수술에 대한 보장입니다. 대표 검토 대상: 암의 직접 치료 목적 수술에 대한 보장 유형입니다.",
       "checks": [
         "암의 분류 및 보장개시 조건 확인",
         "일반암과 소액암 관련 수술 지급금액 구분",
-        "수술 정의와 수술회당 지급 요건 확인"
+        "수술 정의와 수술회당 지급 요건 확인",
+        "수술 정의, 직접 치료, 암 분류 및 지급 횟수"
       ],
       "catalog": "adult",
       "priority": null,
@@ -3058,7 +4123,11 @@ window.COVERAGE_CATALOG = {
       "premium": "설계서 확인 후 입력",
       "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조",
       "exampleAmount": "300만원 / 30만원",
-      "maxSourceUrl": "https://www.heungkukdirect.com/health"
+      "maxSourceUrl": "https://www.heungkukdirect.com/health",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "대장암으로 종양 절제술을 받은 경우.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
     },
     {
       "id": 1031,
@@ -3089,7 +4158,252 @@ window.COVERAGE_CATALOG = {
       "premium": "설계서 확인 후 입력",
       "referenceStatus": "공식 상품안내 참고 · 약관 원문 미대조",
       "exampleAmount": "5만원 / 2.5만원",
-      "maxSourceUrl": "https://www.heungkukdirect.com/health"
+      "maxSourceUrl": "https://www.heungkukdirect.com/health",
+      "reviewStatus": "개별 약관 미대조 · 보장 확정 아님",
+      "codes": "",
+      "claimLine": "공식 안내의 통원 급여금 예시 5만원 및 2.5만원.",
+      "enrollment": "상품별 가입 시기 및 인수조건 확인 필요"
+    },
+    {
+      "id": 1201,
+      "name": "항암약물치료 (개별 검토)",
+      "category": "암 진단·치료",
+      "type": "성인 일반",
+      "topic": "지급 조건",
+      "keywords": "항암약물치료",
+      "summary": "항암제를 투여하여 암을 직접 치료하는 보장 유형입니다.",
+      "checks": [
+        "약제 범위, 호르몬·면역치료 포함 여부 및 지급 횟수",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "adult",
+      "priority": null,
+      "opinion": "",
+      "source": "다(多)사랑 통합보험V2 공식 상품안내",
+      "medical": "항암제를 투여하여 암을 직접 치료하는 보장 유형입니다.",
+      "example": "백혈병 또는 대장암에 항암제를 투여한 경우.",
+      "condition": "약제 범위, 호르몬·면역치료 포함 여부 및 지급 횟수",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "상품별 가입 가능 연령 및 인수조건 확인 필요",
+      "reviewStatus": "기존 자료 참고 · 개별 약관 재대조 필요",
+      "codes": "",
+      "claimLine": "백혈병 또는 대장암에 항암제를 투여한 경우.",
+      "sourceUrl": "https://www.heungkukdirect.com/health"
+    },
+    {
+      "id": 1202,
+      "name": "세기조절방사선치료(IMRT) (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "성인 일반",
+      "topic": "지급 조건",
+      "keywords": "세기조절방사선치료(IMRT)",
+      "summary": "방사선의 세기를 조절해 종양에 집중 조사하는 치료입니다.",
+      "checks": [
+        "IMRT 인정 기준 및 실제 시행 기록",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "adult",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "방사선의 세기를 조절해 종양에 집중 조사하는 치료입니다.",
+      "example": "두경부암에 IMRT를 시행한 경우.",
+      "condition": "IMRT 인정 기준 및 실제 시행 기록",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "상품별 가입 가능 연령 및 인수조건 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "두경부암에 IMRT를 시행한 경우."
+    },
+    {
+      "id": 1204,
+      "name": "CAR-T(카티)항암치료 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "성인 일반",
+      "topic": "지급 조건",
+      "keywords": "CAR-T(카티)항암치료",
+      "summary": "유전적으로 변형한 T세포를 이용하는 세포치료입니다.",
+      "checks": [
+        "허가 적응증, 연령, 약제 및 실제 투여 조건",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "adult",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "유전적으로 변형한 T세포를 이용하는 세포치료입니다.",
+      "example": "재발·불응성 B세포 급성림프모구백혈병에 CAR-T 치료를 시행한 경우.",
+      "condition": "허가 적응증, 연령, 약제 및 실제 투여 조건",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "상품별 가입 가능 연령 및 인수조건 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "재발·불응성 B세포 급성림프모구백혈병에 CAR-T 치료를 시행한 경우."
+    },
+    {
+      "id": 1206,
+      "name": "항암중입자치료 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "성인 일반",
+      "topic": "지급 조건",
+      "keywords": "항암중입자치료",
+      "summary": "탄소이온 등 중입자를 이용해 종양을 조사하는 치료입니다.",
+      "checks": [
+        "중입자 정의, 치료기관 및 국내외 치료 인정 여부",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "adult",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "탄소이온 등 중입자를 이용해 종양을 조사하는 치료입니다.",
+      "example": "전립선암에 탄소이온 방사선치료를 시행한 경우.",
+      "condition": "중입자 정의, 치료기관 및 국내외 치료 인정 여부",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "상품별 가입 가능 연령 및 인수조건 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "전립선암에 탄소이온 방사선치료를 시행한 경우."
+    },
+    {
+      "id": 1207,
+      "name": "항암양성자치료 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "성인 일반",
+      "topic": "지급 조건",
+      "keywords": "항암양성자치료",
+      "summary": "양성자 빔을 이용해 종양을 조사하는 치료입니다.",
+      "checks": [
+        "양성자치료 정의, 치료기관 및 지급 횟수",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "adult",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "양성자 빔을 이용해 종양을 조사하는 치료입니다.",
+      "example": "소아 뇌종양에 양성자치료를 시행한 경우.",
+      "condition": "양성자치료 정의, 치료기관 및 지급 횟수",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "상품별 가입 가능 연령 및 인수조건 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "소아 뇌종양에 양성자치료를 시행한 경우."
+    },
+    {
+      "id": 1208,
+      "name": "암주요치료비 (검토 후보)",
+      "category": "암 진단·치료",
+      "type": "성인 일반",
+      "topic": "지급 조건",
+      "keywords": "암주요치료비",
+      "summary": "암수술·항암약물·항암방사선 등 계약에서 정한 주요 치료를 대상으로 하는 보장 유형입니다.",
+      "checks": [
+        "치료별 지급 여부, 연간 한도, 보장기간 및 병원 제한",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "adult",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "암수술·항암약물·항암방사선 등 계약에서 정한 주요 치료를 대상으로 하는 보장 유형입니다.",
+      "example": "암 확진 후 종양 절제술 또는 항암치료를 받은 경우.",
+      "condition": "치료별 지급 여부, 연간 한도, 보장기간 및 병원 제한",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "상품별 가입 가능 연령 및 인수조건 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "",
+      "claimLine": "암 확진 후 종양 절제술 또는 항암치료를 받은 경우."
+    },
+    {
+      "id": 1211,
+      "name": "심혈관질환진단비 (검토 후보)",
+      "category": "뇌·심장",
+      "type": "성인 일반",
+      "topic": "지급 조건",
+      "keywords": "심혈관질환진단비",
+      "summary": "상품별 특정 심혈관질환 분류에 해당하는 진단을 대상으로 하는 보장 유형입니다.",
+      "checks": [
+        "특정Ⅰ·Ⅱ, 부정맥 등 세부 분류 및 중복 지급",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "adult",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "상품별 특정 심혈관질환 분류에 해당하는 진단을 대상으로 하는 보장 유형입니다.",
+      "example": "심장질환 확진 후 해당 특정 분류표를 대조하는 경우.",
+      "condition": "특정Ⅰ·Ⅱ, 부정맥 등 세부 분류 및 중복 지급",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "상품별 가입 가능 연령 및 인수조건 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "상품별 분류표 확인 필요",
+      "claimLine": "심장질환 확진 후 해당 특정 분류표를 대조하는 경우."
+    },
+    {
+      "id": 1213,
+      "name": "순환계주요치료비 (검토 후보)",
+      "category": "뇌·심장",
+      "type": "성인 일반",
+      "topic": "지급 조건",
+      "keywords": "순환계주요치료비",
+      "summary": "계약에서 정한 순환계질환과 주요 치료를 대상으로 하는 보장 유형입니다.",
+      "checks": [
+        "수술·혈전용해·혈전제거·중환자실 등 실제 포함 항목, 연간 한도",
+        "실제 판매 여부 및 가입 가능 연령 확인",
+        "치료 사례는 의학적 예시이며 보험금 지급 확정 아님"
+      ],
+      "catalog": "adult",
+      "priority": null,
+      "opinion": "",
+      "source": "해당 상품 약관 원문 및 판매 여부 미확인",
+      "medical": "계약에서 정한 순환계질환과 주요 치료를 대상으로 하는 보장 유형입니다.",
+      "example": "급성심근경색으로 관상동맥 중재술을 받은 경우.",
+      "condition": "수술·혈전용해·혈전제거·중환자실 등 실제 포함 항목, 연간 한도",
+      "amount": "설계서 확인 필요",
+      "term": "설계서 확인 필요",
+      "premium": "설계서 확인 필요",
+      "verified": false,
+      "maxStatus": "unverified",
+      "enrollment": "상품별 가입 가능 연령 및 인수조건 확인 필요",
+      "reviewStatus": "검토 후보 · 상품 약관 미확인",
+      "codes": "I00–I99 (순환계 일반 분류, 보장 범위 아님)",
+      "claimLine": "급성심근경색으로 관상동맥 중재술을 받은 경우."
     }
   ],
   "savings": []
