@@ -25,3 +25,11 @@
 공식 도움말:
 https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits
+
+
+## 공통 콘텐츠 플랫폼 (V16)
+모든 특약(태아·어린이, 성인 및 이후 신규 분류)에서 하단 콘텐츠 미리보기와 관리자 편집기를 동일하게 사용합니다. 실손보험·저축편 탭에서도 페이지 전체 콘텐츠를 등록하거나 새 특약을 추가할 수 있습니다.
+- 관리자: 분류 탭 선택 → 특약 선택(또는 **페이지 전체 콘텐츠 편집**) → 콘텐츠 추가 → 하단 미리보기 → 임시 반영 → 저장 및 홈페이지 반영.
+- 새 페이지: `catalog-data.js`에 분류 배열 추가, `site-config.js`의 enabledCatalogs와 catalogLabels 설정. 새 분류가 관리자에 자동 표시됩니다.
+- 구현 및 유지보수 기준: [AGENTS.md](AGENTS.md).
+- 회귀 테스트: 저장소 루트에서 `node tests/media.cjs`, `node tests/platform.cjs`를 실행합니다(실제 공개 데이터 변경 없음).
